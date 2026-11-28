@@ -1,0 +1,69 @@
+[window]
+startup_mode = "Fullscreen"
+decorations = "None"
+padding = {
+	x = 10,
+	y= 10,
+}
+[font]
+size = 16.0
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+[colors.primary]
+background = '#000000'
+foreground = '#b9b9b9'
+dim_foreground = '#777777'
+bright_foreground = '#dedede'
+
+[colors.cursor]
+text = '#181818'
+cursor = '#b9b9b9'
+
+[colors.vi_mode_cursor]
+text = '#181818'
+cursor = '#368aeb'
+
+[colors.selection]
+text = '#181818'
+background = '#b9b9b9'
+
+[colors.search.matches]
+foreground = '#181818'
+background = '#dbb32d'
+
+[colors.search.focused_match]
+foreground = '#181818'
+background = '#e67f43'
+
+[colors.normal]
+black   = '#252525'
+red     = '#ed4a46'
+green   = '#70b433'
+yellow  = '#dbb32d'
+blue    = '#368aeb'
+magenta = '#eb6eb7'
+cyan    = '#3fc5b7'
+white   = '#777777'
+
+[colors.bright]
+black   = '#3b3b3b'
+red     = '#ff5e56'
+green   = '#83c746'
+yellow  = '#efc541'
+blue    = '#4f9cfe'
+magenta = '#ff81ca'
+cyan    = '#56d8c9'
+white   = '#dedede'
+
+[colors.dim]
+black   = '#181818'
+red     = '#ed4a46'
+green   = '#70b433'
+yellow  = '#dbb32d'
+blue    = '#368aeb'
+magenta = '#eb6eb7'
+cyan    = '#3fc5b7'
+white   = '#777777'
